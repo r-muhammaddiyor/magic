@@ -1,0 +1,1 @@
+#Magic uida qilingan ustoz!
